@@ -1,5 +1,11 @@
 # harness-engineering-demo
 
+> **Status:** Working demo with six tutorial tracks.
+>
+> **Family:** Agent tooling
+>
+> **Start here:** [START-HERE.md](START-HERE.md)
+
 [![Harness](https://img.shields.io/badge/Harness-15%2F17_enforced-brightgreen?style=flat-square)](HARNESS.md)
 [![Harness Health](https://img.shields.io/badge/Harness_Health-Attention-DAA520?style=flat-square)](observability/snapshots/2026-09-25-snapshot.md)
 
